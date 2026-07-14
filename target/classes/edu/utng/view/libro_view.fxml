@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.utng.controller.LibroController">
+    <padding><Insets bottom="20.0" left="20.0" right="20.0" top="20.0" /></padding>
+    
+    <GridPane hgap="10.0" vgap="10.0">
+        <Label text="Título:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <TextField fx:id="txtTitulo" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+        <Label text="Autor:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <TextField fx:id="txtAutor" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+        <Label text="Año:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+        <TextField fx:id="txtAnio" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+    </GridPane>
+    
+    <HBox spacing="10.0">
+        <Button text="Guardar" onAction="#guardarLibro" />
+        <Button text="Modificar" onAction="#modificarLibro" />
+        <Button text="Eliminar" onAction="#eliminarLibro" />
+        <Button text="Limpiar" onAction="#limpiarCampos" />
+    </HBox>
+    
+    <TableView fx:id="tablaLibros" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50.0" />
+            <TableColumn fx:id="colTitulo" text="Título" prefWidth="150.0" />
+            <TableColumn fx:id="colAutor" text="Autor" prefWidth="150.0" />
+            <TableColumn fx:id="colAnio" text="Año" prefWidth="70.0" />
+        </columns>
+    </TableView>
+</VBox>
