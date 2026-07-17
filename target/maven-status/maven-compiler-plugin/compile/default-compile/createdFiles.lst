@@ -1,0 +1,4 @@
+com\universidad\studentconnect\infrastructure\controllers\StudentController.class
+com\universidad\studentconnect\domain\Student.class
+com\universidad\studentconnect\usecase\ManageStudentsUseCase.class
+com\universidad\studentconnect\infrastructure\App.class
